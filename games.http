@@ -1,0 +1,46 @@
+GET http://localhost:5208/v1/api
+
+###
+POST http://localhost:5208/v1/api/game
+Content-Type: application/json
+
+{
+    "name" : "Microcraft",
+    "genreId" : 5,
+    "price" : 19.99,
+    "releaseDate" : "2011-11-18"
+}
+
+###
+POST http://localhost:5208/v1/api/game
+Content-Type: application/json
+
+{
+    "name" : "LOL",
+    "genreId" : 1,
+    "price" : 19.99,
+    "releaseDate" : "2011-11-18"
+}
+
+###
+POST http://localhost:5208/v1/api/game
+Content-Type: application/json
+
+{
+    "genreId" : 2,
+    "price" : 19.99,
+    "releaseDate" : "2011-11-18"
+}
+###
+GET http://localhost:5208/v1/api/game/1
+
+###
+PUT http://localhost:5208/v1/api/game/1
+Content-Type: application/json
+
+{
+    "name" : "Microcraft2",
+    "genreId" : 1,
+    "price" : 19.99,
+    "releaseDate" : "2011-11-18"
+}
